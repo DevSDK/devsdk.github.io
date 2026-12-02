@@ -24,7 +24,7 @@ filepath: https://github.com/DevSDK/devsdk.github.io/blob/main/_i18n/ko/_posts/2
 
 더 자세한 내용과 회사 구조는 이 영상에서 볼 수 있다.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/du7fC8VCbXg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" style="max-width: 100%; height: auto; aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/du7fC8VCbXg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 <br/>
 
 그러니까... Igalia에서 일한 지 1년쯤 됐다는 얘기다. 2025년 12월에 합류했다.

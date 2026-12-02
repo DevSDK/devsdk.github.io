@@ -24,7 +24,7 @@ Igalia, the open source consultancy, has three stages of employment:
 
 You can find more details about this and the company structure in this video:
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/du7fC8VCbXg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" style="max-width: 100%; height: auto; aspect-ratio: 16 / 9;" src="https://www.youtube.com/embed/du7fC8VCbXg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 <br/>
 
 So... that means I've been working at Igalia for about a year. I joined in December 2025.
